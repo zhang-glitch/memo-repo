@@ -1,0 +1,22 @@
+{
+  "name": "@zhang-glitch/a",
+  "version": "2.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "runIndexA": "node index.js",
+    "runIndex": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@zhang-glitch/b": "^1.0.0",
+    "@zhang-glitch/c": "^1.0.0",
+    "lodash": "^4.17.21"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
