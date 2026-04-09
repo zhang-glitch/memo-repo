@@ -15,7 +15,7 @@ const RAW_RUNTIME_STATE =
       "reference": "workspace:."\
     },\
     {\
-      "name": "a",\
+      "name": "@zhang-glitch/yarn-berry-a-demo",\
       "reference": "workspace:packages/a"\
     },\
     {\
@@ -27,8 +27,8 @@ const RAW_RUNTIME_STATE =
   "ignorePatternData": "(^(?:\\\\.yarn\\\\/sdks(?:\\\\/(?!\\\\.{1,2}(?:\\\\/|$))(?:(?:(?!(?:^|\\\\/)\\\\.{1,2}(?:\\\\/|$)).)*?)|$))$)",\
   "pnpZipBackend": "libzip",\
   "fallbackExclusionList": [\
+    ["@zhang-glitch/yarn-berry-a-demo", ["workspace:packages/a"]],\
     ["@zhang-glitch/yarn-berry-b-demo", ["workspace:packages/b"]],\
-    ["a", ["workspace:packages/a"]],\
     ["yarn-berry-demo", ["workspace:."]]\
   ],\
   "fallbackPool": [\
@@ -43,31 +43,31 @@ const RAW_RUNTIME_STATE =
         "linkType": "SOFT"\
       }]\
     ]],\
+    ["@zhang-glitch/yarn-berry-a-demo", [\
+      ["workspace:packages/a", {\
+        "packageLocation": "./packages/a/",\
+        "packageDependencies": [\
+          ["@zhang-glitch/yarn-berry-a-demo", "workspace:packages/a"],\
+          ["@zhang-glitch/yarn-berry-b-demo", "workspace:packages/b"]\
+        ],\
+        "linkType": "SOFT"\
+      }]\
+    ]],\
     ["@zhang-glitch/yarn-berry-b-demo", [\
       ["workspace:packages/b", {\
         "packageLocation": "./packages/b/",\
         "packageDependencies": [\
           ["@zhang-glitch/yarn-berry-b-demo", "workspace:packages/b"],\
-          ["lodash", "npm:4.17.21"]\
-        ],\
-        "linkType": "SOFT"\
-      }]\
-    ]],\
-    ["a", [\
-      ["workspace:packages/a", {\
-        "packageLocation": "./packages/a/",\
-        "packageDependencies": [\
-          ["@zhang-glitch/yarn-berry-b-demo", "workspace:packages/b"],\
-          ["a", "workspace:packages/a"]\
+          ["lodash", "npm:4.18.1"]\
         ],\
         "linkType": "SOFT"\
       }]\
     ]],\
     ["lodash", [\
-      ["npm:4.17.21", {\
-        "packageLocation": "../../../../AppData/Local/Yarn/Berry/cache/lodash-npm-4.17.21-6382451519-10c0.zip/node_modules/lodash/",\
+      ["npm:4.18.1", {\
+        "packageLocation": "../../../.yarn/berry/cache/lodash-npm-4.18.1-a64c3070ac-10c0.zip/node_modules/lodash/",\
         "packageDependencies": [\
-          ["lodash", "npm:4.17.21"]\
+          ["lodash", "npm:4.18.1"]\
         ],\
         "linkType": "HARD"\
       }]\
